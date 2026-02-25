@@ -3,15 +3,6 @@
 A feature-rich Flutter application for browsing movies, checking showtimes, and booking tickets. This project demonstrates a modern Flutter development approach using Riverpod for state management.
 
 ## 📱 Features
-
-GROUP MEMBERS: 
-1. Teng chanthapanhareach
-2. Sin manyvathana
-3. Thet Panhayuth
-4. Oeng Oudom 
-5. Run Visal
-6. VornVirak  Khemra
-
 - **Movie Discovery**: Browse trending, now playing, and upcoming movies (Home Screen).
 - **Movie Details**: View comprehensive movie information including detailed descriptions and visuals (Detail Screen).
 - **Cinema & Showtimes**: Find cinemas and check available showtimes (Cinema & Showtime Screens).
